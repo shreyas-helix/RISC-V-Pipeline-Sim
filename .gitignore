@@ -1,0 +1,20 @@
+# Local-only folders
+submissions/
+test_cpp/
+test_io/
+test_py/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Build outputs
+build/
+code/build/
+rv32i_sim
+*.o
+*.out
+
+# OS / editor
+.DS_Store
